@@ -131,6 +131,6 @@ Static object representing a default configuration set.
 | consul | <code>object</code> | Object for configuring consul related parameters. |
 | consul.host | <code>object</code> | Hostname of a consul server. |
 | consul.redisServiceName | <code>object</code> | Name of the enpoint for the Redis server in consul. |
-| consul.redisPasswordKey | <code>object</code> | Consul configuration key for Redis authorisation. |
+| consul.redisPasswordKey | <code>object</code> | Consul configuration key for Redis authorisation. Might be null or false if not desired to be used. |
 | context | <code>object</code> | Optional context object to automatically extend emitted messages. |
 

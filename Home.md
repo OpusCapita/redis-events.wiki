@@ -38,7 +38,7 @@ Depending on whenever a full *channel* name or a channel pattern is passed, the 
 for the channel gets called with a different set of input parameters. Full channels get called with two
 parameters (message, channel), patterns get called with three parameters (message, channel, pattern).
 
-**Kind**: instance method of <code>[RedisEvents](#RedisEvents)</code>  
+**Kind**: instance method of [<code>RedisEvents</code>](#RedisEvents)  
 **Returns**: <code>Promise</code> - [Promise](http://bluebirdjs.com/docs/api-reference.html) resolving with true if the subscription succeeded. Otherwise false or an error.  
 
 | Param | Type | Description |
@@ -51,7 +51,7 @@ parameters (message, channel), patterns get called with three parameters (messag
 ### redisEvents.unsubscribe(channel) ⇒ <code>Promise</code>
 This method allows you to unsubscribe from a previous subscribed *channel* or pattern.
 
-**Kind**: instance method of <code>[RedisEvents](#RedisEvents)</code>  
+**Kind**: instance method of [<code>RedisEvents</code>](#RedisEvents)  
 **Returns**: <code>Promise</code> - [Promise](http://bluebirdjs.com/docs/api-reference.html) resolving with true or false.  
 
 | Param | Type | Description |
@@ -63,7 +63,7 @@ This method allows you to unsubscribe from a previous subscribed *channel* or pa
 ### redisEvents.disposeSubscriber() ⇒ <code>Promise</code>
 Method for releasing all subscriptions and closing the connection to the Redis server.
 
-**Kind**: instance method of <code>[RedisEvents](#RedisEvents)</code>  
+**Kind**: instance method of [<code>RedisEvents</code>](#RedisEvents)  
 **Returns**: <code>Promise</code> - [Promise](http://bluebirdjs.com/docs/api-reference.html) resolving with true or false if there was no active connection.  
 <a name="RedisEvents+emit"></a>
 
@@ -76,7 +76,7 @@ the event is raised.
 You might want to leave the *channel* parameter empty if the instance of RedisEvents was constructed passing
 the defaultEmitChannel parameter found at [DefaultConfig](DefaultConfig).
 
-**Kind**: instance method of <code>[RedisEvents](#RedisEvents)</code>  
+**Kind**: instance method of [<code>RedisEvents</code>](#RedisEvents)  
 **Returns**: <code>Promise</code> - [Promise](http://bluebirdjs.com/docs/api-reference.html) resolving with true when the event was published or rejecting with an error.  
 
 | Param | Type | Description |
@@ -89,14 +89,14 @@ the defaultEmitChannel parameter found at [DefaultConfig](DefaultConfig).
 ### redisEvents.disposeEmitter() ⇒ <code>Promise</code>
 Method for closing the publishing connection to the Redis server.
 
-**Kind**: instance method of <code>[RedisEvents](#RedisEvents)</code>  
+**Kind**: instance method of [<code>RedisEvents</code>](#RedisEvents)  
 **Returns**: <code>Promise</code> - [Promise](http://bluebirdjs.com/docs/api-reference.html) resolving with true or false if there was no active connection.  
 <a name="RedisEvents+disposeAll"></a>
 
 ### redisEvents.disposeAll() ⇒ <code>Promise</code>
 Releases all subscriptions, publishing channels and Redis connections.
 
-**Kind**: instance method of <code>[RedisEvents](#RedisEvents)</code>  
+**Kind**: instance method of [<code>RedisEvents</code>](#RedisEvents)  
 **Returns**: <code>Promise</code> - [Promise](http://bluebirdjs.com/docs/api-reference.html) resolving with two results.  
 <a name="RedisEvents+contextify"></a>
 
@@ -105,7 +105,7 @@ Allows adding a default context to every event emitted if the message passed to 
 method already is an object. You may also want to construct an instance of RedisEvents by passing the context
 parameter to the constructor. For further information have a look at [DefaultConfig](DefaultConfig).
 
-**Kind**: instance method of <code>[RedisEvents](#RedisEvents)</code>  
+**Kind**: instance method of [<code>RedisEvents</code>](#RedisEvents)  
 <a name="RedisEvents+hasSubscription"></a>
 
 ### redisEvents.hasSubscription() ⇒ <code>boolean</code>
@@ -113,14 +113,14 @@ Checks whenever the passed *channel* or pattern already has an active subscripti
 current instance of RedisEvents. The *channel* can either be a full name of a
 channel or a Redis [subscribe-pattern](https://redis.io/topics/pubsub).
 
-**Kind**: instance method of <code>[RedisEvents](#RedisEvents)</code>  
+**Kind**: instance method of [<code>RedisEvents</code>](#RedisEvents)  
 **Returns**: <code>boolean</code> - Returns true if the *channel* is already registered; otherwise false.  
 <a name="RedisEvents.DefaultConfig"></a>
 
 ### RedisEvents.DefaultConfig
 Static object representing a default configuration set.
 
-**Kind**: static property of <code>[RedisEvents](#RedisEvents)</code>  
+**Kind**: static property of [<code>RedisEvents</code>](#RedisEvents)  
 **Properties**
 
 | Name | Type | Description |
